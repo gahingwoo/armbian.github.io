@@ -120,7 +120,7 @@
       "script_link": "https://github.com/armbian/armbian.github.io/blob/main/.github/workflows/data-update-dut-inventory.yml",
       "filelength": 5022,
       "edited": "2026-10-15T17:33:44.000Z",
-      "executed": "2026-12-26T09:14:54Z",
+      "executed": "2026-12-27T09:39:22Z",
       "last_run_status": "success",
       "retry_count": 0,
       "total_run_time_seconds": 49,
